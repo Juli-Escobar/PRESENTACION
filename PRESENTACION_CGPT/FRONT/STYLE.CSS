@@ -1,0 +1,461 @@
+
+
+        /* Estilos generales de toda la página */
+        body{
+            margin: 0; /* Elimina espacios externos */
+            padding: 0; /* Elimina espacios internos */
+            font-family: 'Comfortaa', sans-serif; /* Cambia la tipografía */
+            background: linear-gradient(to bottom, #dff6ff, #b8e8fc); /* Fondo degradado azul claro */
+            color: #1b4965; /* Color principal del texto */
+        }
+
+        /* Contenedor superior */
+        header{
+            display: flex; /* Coloca elementos uno al lado del otro */
+            justify-content: space-between; /* Separa logo y menú */
+            align-items: center; /* Centra verticalmente */
+            padding: 20px 50px; /* Espaciado interno */
+            background-color: rgba(255,255,255,0.3); /* Fondo transparente */
+            backdrop-filter: blur(5px); /* Efecto vidrio */
+        }
+
+        /* Nombre principal */
+        h3{
+            font-size: 28px; /* Tamaño del texto */
+            margin: 0;
+        }
+
+        /* Barra de navegación */
+        .barra-navegacion ul{
+            display: flex; /* Coloca los botones en fila */
+            list-style: none; /* Quita los puntos de la lista */
+            gap: 25px; /* Espacio entre botones */
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Links del menú */
+        .barra-navegacion a{
+            text-decoration: none; /* Quita el subrayado */
+            color: #1b4965; /* Color del texto */
+            font-weight: bold;
+            transition: 0.3s; /* Animación suave */
+        }
+
+        /* Efecto al pasar el mouse */
+        .barra-navegacion a:hover{
+            color: #5fa8d3; /* Cambia el color */
+        }
+
+        /* Sección principal */
+        .inicio{
+            display: flex; /* Texto y foto uno al lado del otro */
+            justify-content: center; /* Centra horizontalmente */
+            align-items: center; /* Centra verticalmente */
+            gap: 50px; /* Espacio entre texto y foto */
+            padding: 80px 50px;
+        }
+
+        /* Caja del texto */
+        .texto{
+            max-width: 500px; /* Ancho máximo */
+        }
+
+        /* Título */
+        h2{
+            font-size: 40px;
+            margin-bottom: 20px;
+        }
+
+        /* Párrafo */
+        p{
+            font-size: 18px;
+            line-height: 1.8; /* Espacio entre líneas */
+        }
+
+        /* Imagen */
+        .foto img{
+            width: 250px; /* Tamaño de la imagen */
+            height: 250px;
+            object-fit: cover; /* Ajusta la imagen */
+            border-radius: 50%; /* Hace la foto redonda */
+            border: 5px solid white; /* Borde blanco */
+            box-shadow: 0px 4px 15px rgba(0,0,0,0.2); /* Sombra */
+        }
+
+        /* Diseño adaptable para celular */
+        @media(max-width: 768px){
+
+            .inicio{
+                flex-direction: column; /* Pone elementos uno debajo del otro */
+                text-align: center;
+            }
+
+            header{
+                flex-direction: column; /* Menú debajo del nombre */
+                gap: 20px;
+            }
+
+            .barra-navegacion ul{
+                flex-wrap: wrap; /* Permite varias líneas */
+                justify-content: center;
+            }
+        }
+
+     /* =========================
+           BARRA DE NAVEGACIÓN
+        ========================== */
+
+        header{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 50px;
+            background-color: rgba(255,255,255,0.3);
+            backdrop-filter: blur(5px);
+        }
+
+        h3{
+            margin: 0;
+            font-size: 28px;
+        }
+
+        .barra-navegacion ul{
+            display: flex;
+            list-style: none;
+            gap: 25px;
+            margin: 0;
+            padding: 0;
+        }
+
+        .barra-navegacion a{
+            text-decoration: none;
+            color: #1b4965;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .barra-navegacion a:hover{
+            color: #5fa8d3;
+        }
+
+
+    /* =========================
+           SECCIÓN PRINCIPAL
+        ========================== */
+
+        .sobre-mi{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 60px;
+            padding: 80px 50px;
+            flex-wrap: wrap;
+        }
+
+        /* Caja de información */
+        .info{
+            max-width: 600px;
+        }
+
+        h1{
+            font-size: 45px;
+            margin-bottom: 20px;
+        }
+
+        p{
+            font-size: 18px;
+            line-height: 1.8;
+        }
+
+        /* =========================
+           FOTO
+        ========================== */
+
+        .foto img{
+            width: 280px;
+            height: 280px;
+            object-fit: cover;
+            border-radius: 25px;
+            border: 5px solid white;
+            box-shadow: 0px 6px 20px rgba(0,0,0,0.2);
+            transition: 0.4s;
+        }
+
+        /* Efecto moderno */
+        .foto img:hover{
+            transform: scale(1.05) rotate(1deg);
+        }
+
+        /* =========================
+           TARJETAS INNOVADORAS
+        ========================== */
+
+        .contenedor-cards{
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            padding: 20px 50px 80px;
+        }
+
+        /* Tarjeta */
+        .card{
+            width: 250px;
+            background-color: rgba(255,255,255,0.4);
+            backdrop-filter: blur(8px);
+            border-radius: 20px;
+            padding: 25px;
+            text-align: center;
+            box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+            transition: 0.4s;
+        }
+
+        /* Animación */
+        .card:hover{
+            transform: translateY(-10px);
+            background-color: rgba(255,255,255,0.6);
+        }
+
+        .card h2{
+            margin-bottom: 15px;
+        }
+
+        /* =========================
+           FRASE MOTIVADORA
+        ========================== */
+
+        .frase{
+            margin: 50px auto;
+            width: 80%;
+            text-align: center;
+            background-color: rgba(255,255,255,0.4);
+            padding: 30px;
+            border-radius: 20px;
+            font-size: 22px;
+            box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+        }
+
+        /* =========================
+           RESPONSIVE
+        ========================== */
+
+        @media(max-width:768px){
+
+            header{
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            .sobre-mi{
+                text-align: center;
+            }
+
+            .barra-navegacion ul{
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+        }
+
+
+
+
+
+        /* =========================
+           ESTILOS GENERALES
+        ========================== */
+
+        body{
+            margin: 0;
+            padding: 0;
+            font-family: 'Comfortaa', sans-serif;
+            background: linear-gradient(to bottom, #dff6ff, #b8e8fc);
+            color: #1b4965;
+        }
+
+        /* =========================
+           HEADER
+        ========================== */
+
+        header{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 50px;
+            background-color: rgba(255,255,255,0.3);
+            backdrop-filter: blur(5px);
+        }
+
+        h3{
+            margin: 0;
+            font-size: 28px;
+        }
+
+        /* =========================
+           NAVBAR
+        ========================== */
+
+        .barra-navegacion ul{
+            display: flex;
+            list-style: none;
+            gap: 25px;
+            margin: 0;
+            padding: 0;
+        }
+
+        .barra-navegacion a{
+            text-decoration: none;
+            color: #1b4965;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .barra-navegacion a:hover{
+            color: #5fa8d3;
+        }
+
+        /* =========================
+           TÍTULO PRINCIPAL
+        ========================== */
+
+        .titulo{
+            text-align: center;
+            margin-top: 60px;
+        }
+
+        .titulo h1{
+            font-size: 50px;
+            margin-bottom: 15px;
+        }
+
+        .titulo p{
+            font-size: 18px;
+            width: 70%;
+            margin: auto;
+            line-height: 1.8;
+        }
+
+        /* =========================
+           EXPERIENCIAS
+        ========================== */
+
+        .contenedor-experiencias{
+            width: 85%;
+            margin: 70px auto;
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+        }
+
+        /* Tarjeta de experiencia */
+        .experiencia{
+            background-color: rgba(255,255,255,0.4);
+            backdrop-filter: blur(8px);
+            border-radius: 25px;
+            padding: 35px;
+            box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+            transition: 0.4s;
+        }
+
+        /* Animación */
+        .experiencia:hover{
+            transform: translateY(-8px);
+            background-color: rgba(255,255,255,0.6);
+        }
+
+        /* Títulos */
+        .experiencia h2{
+            margin-bottom: 10px;
+            font-size: 30px;
+        }
+
+        /* Fecha */
+        .fecha{
+            color: #5fa8d3;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        /* Texto */
+        .experiencia p{
+            line-height: 1.8;
+            font-size: 17px;
+        }
+
+        /* =========================
+           SECCIÓN EXTRA
+        ========================== */
+
+        .habilidades{
+            width: 85%;
+            margin: auto;
+            margin-bottom: 80px;
+        }
+
+        .habilidades h2{
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 35px;
+        }
+
+        /* Contenedor de habilidades */
+        .skills{
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        /* Caja */
+        .skill{
+            background-color: rgba(255,255,255,0.5);
+            padding: 20px 30px;
+            border-radius: 20px;
+            font-weight: bold;
+            box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        .skill:hover{
+            transform: scale(1.08);
+            background-color: white;
+        }
+
+        /* =========================
+           FRASE FINAL
+        ========================== */
+
+        .frase{
+            width: 75%;
+            margin: auto;
+            margin-bottom: 70px;
+            text-align: center;
+            background-color: rgba(255,255,255,0.4);
+            padding: 30px;
+            border-radius: 25px;
+            font-size: 22px;
+            box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+        }
+
+        /* =========================
+           RESPONSIVE
+        ========================== */
+
+        @media(max-width:768px){
+
+            header{
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            .barra-navegacion ul{
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .titulo p{
+                width: 90%;
+            }
+
+        }
